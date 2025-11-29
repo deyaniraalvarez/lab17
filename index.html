@@ -1,1 +1,74 @@
 creacion de sitio web
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Mi Sitio Web Personal - Portfolio</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <img src="images/logo.png" alt="Logo" class="logo" />
+      <nav>
+        <ul class="nav-list">
+          <li><a href="#about">Sobre mí</a></li>
+          <li><a href="#portfolio">Portafolio</a></li>
+          <li><a href="#contact">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="about" class="section about">
+      <h1>Hola, soy [Tu Nombre]</h1>
+      <p>Breve biografía: estudiante / desarrollador / diseñador — aquí una descripción corta de 2-3 líneas.</p>
+    </section>
+
+    <section id="portfolio" class="section portfolio">
+      <h2>Proyectos</h2>
+      <div class="projects-grid">
+        <article class="project-card">
+          <img src="images/proyecto1.jpg" alt="Proyecto 1" />
+          <h3>Proyecto 1</h3>
+          <p>Descripción corta del proyecto.</p>
+        </article>
+
+        <article class="project-card">
+          <img src="images/proyecto2.jpg" alt="Proyecto 2" />
+          <h3>Proyecto 2</h3>
+          <p>Descripción corta del proyecto.</p>
+        </article>
+
+        <!-- Añade más tarjetas de proyecto aquí -->
+      </div>
+    </section>
+
+    <section id="contact" class="section contact">
+      <h2>Contacto</h2>
+      <form id="contactForm" class="contact-form" novalidate>
+        <label for="name">Nombre</label>
+        <input type="text" id="name" name="name" required />
+
+        <label for="email">Correo electrónico</label>
+        <input type="email" id="email" name="email" required />
+
+        <label for="message">Mensaje</label>
+        <textarea id="message" name="message" rows="5" required></textarea>
+
+        <button type="submit">Enviar</button>
+      </form>
+
+      <div id="formResult" class="form-result" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="year"></span> [Tu Nombre]. Todos los derechos reservados.</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
